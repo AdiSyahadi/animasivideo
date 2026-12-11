@@ -1,0 +1,33 @@
+{
+  "VOICE": "id-ID-ArdiNeural",
+  "CHARACTER": {
+    "skin": "ivory",
+    "face": "genz",
+    "hair": "comma",
+    "outfit": "persib",
+    "emblem": "kujang"
+  },
+  "LEAD": 0.12,
+  "HOLD": 2.0,
+  "GAP": {
+    "s1": 0.25,
+    "s2": 0.30,
+    "s3": 0.25,
+    "s4": 0.25,
+    "s5": 0.28,
+    "s6": 0.25,
+    "s7": 0.28,
+    "cta": 0.30
+  },
+  "TAKES": {
+    "s0": "Ada banyak / *takjil* / khas *Ramadhan* / di Indonesia, / tapi yang *satu* ini / cuma muncul / *setahun* sekali.",
+    "s1": "Namanya / *Kicak,* / jajanan manis / khas *Kampung_Kauman,* / Yogyakarta.",
+    "s2": "Ini *faktanya.* / Kicak cuma / dijajakan / saat bulan *Ramadhan,* / tepatnya di / *Pasar_Sore* / Kampung Kauman.",
+    "s3": "Kudapan ini / pertama kali / dipopulerkan oleh / *Mbah_Wono,* / *warga* asli Kauman, / dan kini / diteruskan secara / *turun-temurun* / oleh keluarganya.",
+    "s4": "Yang bikin / khas, / pengolahannya / masih memakai / *tungku_arang* / agar teksturnya / tetap *pulen* / dan *aromanya* / terjaga.",
+    "s5": "Bahannya / sederhana: / *jadah_ketan* / yang ditumbuk / halus, / dipadukan dengan / parutan *kelapa_muda,* / irisan *nangka* / matang, / santan, gula, / dan daun *pandan.*",
+    "s6": "Biasanya / dibungkus *daun_pisang.* / Rasanya *manis,* / *gurih,* / dan harum / buah *nangka.*",
+    "s7": "Soal asal / kata *Kicak,* / memang belum / ada catatan / *pasti,* / namun *tradisi* / ini terus / dijaga warga.",
+    "cta": "Sudah pernah / coba *Kicak* / Kauman? / Tulis di / *komentar,* / dan *simpan* / video ini!"
+  }
+}

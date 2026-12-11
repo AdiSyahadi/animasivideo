@@ -1,0 +1,31 @@
+/* Chibi style tokens. Inter Tight (fonts/) for everything; Bodoni MT Condensed italic for the key word;
+   Consolas bold caps for labels; Segoe Print for handwritten notes. Off Windows, Instrument Serif italic and IBM Plex Mono stand in (SIL OFL). */
+@font-face { font-family: 'Inter Tight'; src: url(fonts/InterTight.ttf) format('truetype'); font-weight: 100 900; }
+/* the key-word serif and the mono labels: the Windows faces if installed, else the free ones in fonts/ */
+@font-face { font-family: 'Bodoni MT Condensed'; font-style: italic; src: local('Bodoni MT Condensed Italic'), local('BodoniMTCondensed-Italic'), url(fonts/InstrumentSerif-Italic.ttf) format('truetype'); }
+@font-face { font-family: 'Consolas'; font-weight: 400 700; src: local('Consolas'), url(fonts/IBMPlexMono-Bold.ttf) format('truetype'); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#film { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Inter Tight', system-ui, sans-serif; color: #f4ece4; -webkit-font-smoothing: antialiased; }
+.L { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.A { position: absolute; }
+.sc { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: none; }
+.mono { font-family: Consolas, 'Cascadia Mono', monospace; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.serif { font-family: 'Bodoni MT Condensed', 'Bodoni MT', Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; }
+/* gc: the dark-glass card every UI mock sits on (tilt it with show()'s base) */
+.gc { background: linear-gradient(160deg, #161d2b 0%, #0e131d 100%); border: 1.5px solid rgba(255, 255, 255, 0.1); border-radius: 18px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); color: #f0f5ff; overflow: hidden; }
+.gc .mono { color: #8c9bb3; }
+/* tg: a small mono skill tag; .hot = blue */
+.tg { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; background: rgba(18, 24, 36, 0.92); border: 1.5px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 9px 15px; font: 700 20px Consolas, monospace; color: #9aa8be; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); }
+.tg i { display: block; width: 7px; height: 7px; border-radius: 50%; background: #5a687d; }
+.tg.hot { background: rgba(25, 65, 140, 0.85); border-color: rgba(59, 130, 246, 0.75); color: #dbeafe; }
+.tg.hot i { background: #3b82f6; box-shadow: 0 0 8px #3b82f6; }
+/* ghost: the giant outlined word behind the caption */
+.ghost { font: 900 250px 'Inter Tight', sans-serif; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 2px rgba(96, 165, 250, 0.14); text-transform: uppercase; line-height: 1; }
+/* big numbers */
+.gold { font-weight: 900; letter-spacing: -0.04em; background: linear-gradient(180deg, #fff3b0 0%, #ffd23f 45%, #f29a12 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 22px rgba(255, 190, 40, 0.75)) drop-shadow(0 6px 0 #9a5208); }
+.chrome { font-weight: 900; letter-spacing: -0.05em; color: #f6f1ec; text-shadow: 0 2px 0 #cfc6bf, 0 4px 0 #b9aea6, 0 6px 0 #a2958c, 0 8px 0 #8a7c73, 0 10px 0 #72645b, 0 24px 40px rgba(0, 0, 0, 0.7); }
+/* captions: the active-word pill is a mask over a second copy of the line */
+#cap > .A { line-height: 0; font-size: 0; }
+#cap .cw { display: inline-block; position: relative; z-index: 2; white-space: pre; padding: 0 10px; }
+#cap .box { position: absolute; z-index: 1; border-radius: 12px; }

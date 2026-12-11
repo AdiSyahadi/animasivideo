@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SVG Kepala Chibi - High Detail Vector</title>
+  <style>
+    body {
+      background: radial-gradient(circle at center, #2d180a 0%, #0d0907 100%);
+      display: flex;
+      gap: 28px;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #f3f4f6;
+    }
+    .card {
+      text-align: center;
+      padding: 12px;
+    }
+    .label {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #fb923c;
+      font-style: italic;
+      font-weight: 600;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MASTER DEFINITIONS (Filter Sticker, Gradasi, Wajah & Mata) -->
+  <svg width="0" height="0" style="position:absolute;">
+    <defs>
+      <!-- Gradasi Kulit Putih Cerah Khas Indonesia (Warm Light Ivory - Peach Undertone) -->
+      <linearGradient id="skin-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#ffebd9" />
+        <stop offset="65%" stop-color="#f7d5b9" />
+        <stop offset="100%" stop-color="#e8bc99" />
+      </linearGradient>
+
+      <!-- Bayangan Lembut Bawah Poni & Dagu -->
+      <linearGradient id="skin-shadow-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#cf9b74" stop-opacity="0.42" />
+        <stop offset="100%" stop-color="#cf9b74" stop-opacity="0" />
+      </linearGradient>
+
+      <!-- Gradasi Rambut Charcoal Gelap -->
+      <linearGradient id="hair-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#35302e" />
+        <stop offset="50%" stop-color="#24201f" />
+        <stop offset="100%" stop-color="#171413" />
+      </linearGradient>
+
+      <!-- Highlight Kilau Rambut -->
+      <linearGradient id="hair-shine" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#4e4744" stop-opacity="0" />
+        <stop offset="50%" stop-color="#574f4c" stop-opacity="0.65" />
+        <stop offset="100%" stop-color="#4e4744" stop-opacity="0" />
+      </linearGradient>
+
+      <!-- Filter Sticker Putih Solid + Soft Glow -->
+      <filter id="sticker-cutout" x="-20%" y="-20%" width="140%" height="140%">
+        <feMorphology in="SourceAlpha" result="DILATED" operator="dilate" radius="4.2" />
+        <feFlood flood-color="#ffffff" flood-opacity="0.96" result="WHITE_FILL" />
+        <feComposite in="WHITE_FILL" in2="DILATED" operator="in" result="WHITE_OUTLINE" />
+        <feGaussianBlur in="WHITE_OUTLINE" stdDeviation="4" result="SOFT_GLOW" />
+        <feFlood flood-color="#ffedd5" flood-opacity="0.45" result="WARM_TINT" />
+        <feComposite in="WARM_TINT" in2="SOFT_GLOW" operator="in" result="WARM_GLOW" />
+        <feMerge>
+          <feMergeNode in="WARM_GLOW" />
+          <feMergeNode in="WHITE_OUTLINE" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+
+      <!-- Komponen Telinga & Bentuk Wajah -->
+      <g id="chibi-head-base">
+        <!-- Telinga Kiri -->
+        <path d="M 66 116 C 50 112, 48 142, 67 144 Z" fill="url(#skin-grad)" stroke="#181412" stroke-width="3.6" stroke-linejoin="round" />
+        <path d="M 62 123 C 56 125, 56 134, 62 136" fill="none" stroke="#c48d66" stroke-width="2.4" stroke-linecap="round" />
+        <!-- Telinga Kanan -->
+        <path d="M 174 116 C 190 112, 192 142, 173 144 Z" fill="url(#skin-grad)" stroke="#181412" stroke-width="3.6" stroke-linejoin="round" />
+        <path d="M 178 123 C 184 125, 184 134, 178 136" fill="none" stroke="#c48d66" stroke-width="2.4" stroke-linecap="round" />
+        <!-- Kontur Wajah Chibi Bulat Proporsional -->
+        <path d="M 65 104 C 65 60, 175 60, 175 104 C 175 152, 154 176, 120 176 C 86 176, 65 152, 65 104 Z"
+              fill="url(#skin-grad)" stroke="#181412" stroke-width="3.8" stroke-linejoin="round" />
+        <!-- Bayangan Lembut di Dahi Bawah Poni -->
+        <path d="M 70 96 C 95 110, 145 110, 170 96 C 170 114, 145 122, 120 122 C 95 122, 70 114, 70 96 Z"
+              fill="url(#skin-shadow-grad)" />
+      </g>
+
+      <!-- Komponen Wajah (Mata Besar Berkilau, Alis Tebal, Mulut) -->
+      <g id="chibi-face-features">
+        <!-- Alis Tebal Ekspresif -->
+        <path d="M 79 107 Q 92 100 105 106" fill="none" stroke="#181412" stroke-width="4.4" stroke-linecap="round" />
+        <path d="M 135 106 Q 148 100 161 107" fill="none" stroke="#181412" stroke-width="4.4" stroke-linecap="round" />
+
+        <!-- Mata Kiri -->
+        <ellipse cx="93" cy="126" rx="11" ry="12.5" fill="#ffffff" stroke="#181412" stroke-width="3.5" />
+        <circle cx="94" cy="126.5" r="7.2" fill="#181412" />
+        <circle cx="91" cy="123" r="2.8" fill="#ffffff" />
+        <circle cx="96.5" cy="129.5" r="1.2" fill="#ffffff" opacity="0.8" />
+
+        <!-- Mata Kanan -->
+        <ellipse cx="147" cy="126" rx="11" ry="12.5" fill="#ffffff" stroke="#181412" stroke-width="3.5" />
+        <circle cx="146" cy="126.5" r="7.2" fill="#181412" />
+        <circle cx="143" cy="123" r="2.8" fill="#ffffff" />
+        <circle cx="148.5" cy="129.5" r="1.2" fill="#ffffff" opacity="0.8" />
+
+        <!-- Rona Pipi Halus -->
+        <ellipse cx="83" cy="138" rx="6" ry="3.2" fill="#f29b88" opacity="0.38" />
+        <ellipse cx="157" cy="138" rx="6" ry="3.2" fill="#f29b88" opacity="0.38" />
+
+        <!-- Hidung Mungil -->
+        <path d="M 118 138 Q 120 141 123 138.5" fill="none" stroke="#c48d66" stroke-width="2.6" stroke-linecap="round" />
+
+        <!-- Mulut Tersenyum Lebar (Bisa di-swap untuk lip-sync) -->
+        <g id="mouth-open">
+          <path d="M 107 149 Q 120 151 133 149 C 133 165, 107 165, 107 149 Z"
+                fill="#881b1b" stroke="#181412" stroke-width="3.2" stroke-linejoin="round" />
+          <path d="M 112 158 Q 120 154 128 158 C 125 162, 115 162, 112 158 Z" fill="#e05252" />
+        </g>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- ========================================================= -->
+  <!-- 1. COMMA HAIR                                             -->
+  <!-- ========================================================= -->
+  <div class="card">
+    <svg viewBox="0 0 240 220" width="230" height="210">
+      <g filter="url(#sticker-cutout)">
+        <!-- Rambut Belakang Mengikuti Lekuk Kepala -->
+        <path d="M 59 114 C 54 68, 80 38, 120 38 C 160 38, 186 68, 181 114 L 170 134 L 70 134 Z"
+              fill="url(#hair-grad)" stroke="#181412" stroke-width="3.8" stroke-linejoin="round" />
+
+        <use href="#chibi-head-base" />
+        <use href="#chibi-face-features" />
+
+        <!-- Poni Comma Hair Berlayer -->
+        <g stroke="#181412" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M 65 92 C 58 104, 60 116, 66 122 C 68 112, 71 103, 74 96 Z" fill="url(#hair-grad)" stroke-width="3.2" />
+          <path d="M 175 92 C 182 104, 180 116, 174 122 C 172 112, 169 103, 166 96 Z" fill="url(#hair-grad)" stroke-width="3.2" />
+
+          <!-- Gumpalan Poni Kiri -->
+          <path d="M 119 41 C 82 39, 57 66, 61 106 C 66 98, 72 91, 79 87 C 77 97, 81 105, 89 109 C 87 98, 92 89, 100 84 C 100 94, 106 101, 114 103 C 107 88, 110 66, 120 53 Z"
+                fill="url(#hair-grad)" stroke-width="3.6" />
+
+          <!-- Gumpalan Poni Kanan -->
+          <path d="M 118 41 C 156 38, 183 65, 179 106 C 174 98, 168 91, 161 87 C 163 97, 159 105, 151 109 C 153 98, 148 89, 140 84 C 140 94, 134 101, 126 103 C 133 88, 130 66, 118 53 Z"
+                fill="url(#hair-grad)" stroke-width="3.6" />
+
+          <!-- Garis Helaian Tekstur Atas -->
+          <path d="M 96 50 C 83 60, 77 73, 76 86" fill="none" stroke-width="2.2" />
+          <path d="M 142 50 C 155 60, 162 73, 163 86" fill="none" stroke-width="2.2" />
+        </g>
+        <ellipse cx="120" cy="62" rx="42" ry="7" fill="url(#hair-shine)" />
+      </g>
+    </svg>
+    <div class="label">1. Comma Hair</div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 2. MESSY WOLF-CUT / SPIKY                                 -->
+  <!-- ========================================================= -->
+  <div class="card">
+    <svg viewBox="0 0 240 220" width="230" height="210">
+      <g filter="url(#sticker-cutout)">
+        <!-- Rambut Belakang Berhelai Runcing Keluar -->
+        <path d="M 58 106 L 44 112 L 56 122 L 49 135 L 65 139 L 61 151 L 78 145
+                 L 162 145 L 179 151 L 175 139 L 191 135 L 184 122 L 196 112 L 182 106
+                 C 188 66, 162 36, 120 36 C 78 36, 52 66, 58 106 Z"
+              fill="url(#hair-grad)" stroke="#181412" stroke-width="3.8" stroke-linejoin="round" />
+
+        <use href="#chibi-head-base" />
+        <use href="#chibi-face-features" />
+
+        <!-- Poni Wolf-Cut Berlapis Tajam -->
+        <g stroke="#181412" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M 103 40 L 111 23 L 122 35 L 136 26 L 133 41
+                   C 167 46, 187 74, 184 114
+                   C 178 103, 173 95, 167 90
+                   C 169 101, 166 110, 160 116
+                   C 159 101, 154 90, 147 83
+                   C 148 96, 144 106, 137 112
+                   C 136 96, 131 84, 123 78
+                   C 122 93, 117 104, 110 111
+                   C 109 96, 104 85, 97 79
+                   C 96 94, 91 105, 84 112
+                   C 84 99, 80 90, 74 86
+                   C 71 97, 65 106, 56 114
+                   C 53 74, 73 46, 103 40 Z"
+                fill="url(#hair-grad)" stroke-width="3.6" />
+
+          <path d="M 92 52 C 81 62, 76 74, 74 85" fill="none" stroke-width="2.2" />
+          <path d="M 121 44 C 120 56, 121 68, 123 78" fill="none" stroke-width="2.2" />
+          <path d="M 148 52 C 159 62, 164 75, 167 89" fill="none" stroke-width="2.2" />
+        </g>
+        <ellipse cx="120" cy="60" rx="44" ry="7" fill="url(#hair-shine)" />
+      </g>
+    </svg>
+    <div class="label">2. Messy Wolf-Cut</div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 3. PIXAR SWEPT + SUNGLASSES                               -->
+  <!-- ========================================================= -->
+  <div class="card">
+    <svg viewBox="0 0 240 220" width="230" height="210">
+      <g filter="url(#sticker-cutout)">
+        <!-- Rambut Belakang Rapi -->
+        <path d="M 62 112 C 58 68, 82 38, 120 38 C 158 38, 182 68, 178 112 L 168 132 L 72 132 Z"
+              fill="url(#hair-grad)" stroke="#181412" stroke-width="3.8" stroke-linejoin="round" />
+
+        <use href="#chibi-head-base" />
+        <use href="#chibi-face-features" />
+
+        <!-- Kacamata Hitam Stylish -->
+        <g id="sunglasses">
+          <path d="M 67 120 L 76 120 M 113 121 L 127 121 M 164 120 L 173 120"
+                stroke="#181412" stroke-width="4" stroke-linecap="round" />
+          <rect x="75" y="114" width="38" height="24" rx="7" fill="#18181b" stroke="#111113" stroke-width="3.2" />
+          <path d="M 83 118 L 91 134 M 93 118 L 98 128" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.35" />
+          <rect x="127" y="114" width="38" height="24" rx="7" fill="#18181b" stroke="#111113" stroke-width="3.2" />
+          <path d="M 135 118 L 143 134 M 145 118 L 150 128" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.35" />
+        </g>
+
+        <!-- Rambut Pixar Swept -->
+        <g stroke="#181412" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M 64 102
+                   C 59 64, 86 36, 128 38
+                   C 158 39, 181 58, 181 96
+                   C 177 88, 173 83, 168 80
+                   C 169 89, 166 96, 161 101
+                   C 159 86, 148 76, 132 74
+                   C 114 72, 96 76, 82 86
+                   C 81 94, 77 101, 71 105
+                   C 70 97, 67 93, 64 102 Z"
+                fill="url(#hair-grad)" stroke-width="3.6" />
+          <path d="M 86 58 C 106 49, 134 49, 156 60" fill="none" stroke-width="2.4" />
+          <path d="M 94 68 C 114 61, 136 62, 152 70" fill="none" stroke-width="2.2" />
+        </g>
+        <ellipse cx="122" cy="54" rx="40" ry="6" fill="url(#hair-shine)" />
+      </g>
+    </svg>
+    <div class="label">3. Pixar Swept + Kacamata</div>
+  </div>
+
+</body>
+</html>

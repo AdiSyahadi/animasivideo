@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.char_preview_tmp/
+char-preview.jpg
+
+# Generated assets (rebuilt by `python main.py setup`)
+web/fonts/
+web/sfx/
+web/music/
+
+# Per-video generated build artifacts
+videos/*/vo/
+videos/*/frames/
+videos/*/stills/
+videos/*/timeline.json
+videos/*/timeline.js
+videos/*/cues.json
+videos/*/*.wav
+videos/*/*.mp4
+videos/*/*.jpg
+videos/*/sfx-graph.txt

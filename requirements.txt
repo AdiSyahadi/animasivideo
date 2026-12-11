@@ -1,0 +1,4 @@
+edge-tts>=6.1.12
+gTTS>=2.5.0
+websockets>=12.0
+python-dotenv>=1.0.0

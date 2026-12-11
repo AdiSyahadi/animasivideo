@@ -1,0 +1,33 @@
+{
+  "VOICE": "id-ID-ArdiNeural",
+  "CHARACTER": {
+    "skin": "ivory",
+    "face": "genz",
+    "hair": "comma",
+    "outfit": "persib",
+    "emblem": "kujang"
+  },
+  "LEAD": 0.12,
+  "HOLD": 2.0,
+  "GAP": {
+    "s1": 0.25,
+    "s2": 0.30,
+    "s3": 0.25,
+    "s4": 0.25,
+    "s5": 0.28,
+    "s6": 0.25,
+    "s7": 0.28,
+    "cta": 0.30
+  },
+  "TAKES": {
+    "s0": "Bayangkan ada / *jutaan* / komentar netizen, / gimana cara / komputer tahu / mana yang *puji* / atau *komplain?*",
+    "s1": "Jawabannya / adalah / *Analisis_Sentimen.*",
+    "s2": "Ini *konsepnya.* / Dalam bidang / kecerdasan buatan, / analisis sentimen / bertugas membaca / *opini* atau emosi / dari sebuah *teks.*",
+    "s3": "Secara umum, / teks dikelompokkan / menjadi *tiga:* / sentimen *positif,* / sentimen *negatif,* / dan sentimen *netral.*",
+    "s4": "Contohnya, / ulasan *bagus* / berarti positif, / sedangkan keluhan / *kecewa* / masuk kategori / *negatif.*",
+    "s5": "Bagaimana caranya? / Komputer memakai / teknologi *pemrosesan_bahasa* / untuk *memecah* kata, / menilai *konteks,* / lalu memberi *label* / otomatis.",
+    "s6": "Teknik ini / dipakai bisnis / untuk memantau / *ulasan_produk,* / *tren* media sosial, / hingga *kepuasan* / pelanggan.",
+    "s7": "Tapi ada / *tantangannya.* / Kalimat *sarkasme* / atau bahasa gaul / sering membuat / model AI / masih *keliru.*",
+    "cta": "Mau belajar / cara bikinnya? / Tulis *AI* / di *komentar,* / dan *simpan* / video ini!"
+  }
+}
